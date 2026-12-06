@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Remote bookkeeping administration and records support for UK small businesses and accountancy practices.">
+<title>Moeez Bookkeeping Services | Remote Bookkeeping Support</title>
+<style>
+:root{--navy:#10243a;--navy2:#183653;--gold:#d7ad62;--ink:#1c2936;--muted:#647386;--bg:#f5f7fa;--line:#e3e9ef;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid #ffffff20}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;letter-spacing:.5px;line-height:1.2}.brand small{display:block;color:#cbd6e2;font-size:10px;letter-spacing:2px;margin-top:5px}
+nav{display:flex;gap:24px;font-size:14px;color:#e4ebf2}nav a:hover{color:var(--gold)}.navbtn,.btn{display:inline-block;background:var(--gold);color:#17283a;padding:12px 19px;border-radius:7px;font-weight:700;border:0;cursor:pointer}
+.hero{background:linear-gradient(120deg,#10243a 0%,#183b5c 100%);color:#fff;padding:92px 0 86px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:54px;align-items:center}.eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(38px,5.5vw,62px);line-height:1.08;letter-spacing:-1.7px;margin:16px 0 20px}.hero p{font-size:18px;color:#d5e0e9;max-width:620px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn.secondary{background:transparent;color:#fff;border:1px solid #ffffff70}
+.hero-card{background:#ffffff12;border:1px solid #ffffff30;border-radius:16px;padding:28px;backdrop-filter:blur(5px)}.hero-card h3{margin:0 0 12px;font-size:18px}.hero-card .metric{font-size:36px;color:var(--gold);font-weight:800}.hero-card p{font-size:14px;margin:4px 0 18px}
+.trust{background:#fff;border-bottom:1px solid var(--line)}.trust-row{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:22px 0;text-align:center;color:var(--muted);font-size:13px}.trust strong{display:block;color:var(--navy);font-size:14px}
+section{padding:76px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 38px}.section-head h2{font-size:34px;line-height:1.2;color:var(--navy);margin:8px 0 12px}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:13px;padding:25px;background:#fff;box-shadow:0 8px 24px #122b4308}.ico{width:43px;height:43px;border-radius:10px;background:#eef3f8;color:var(--navy);display:grid;place-items:center;font-size:21px}.card h3{color:var(--navy);font-size:18px;margin:17px 0 8px}.card p{color:var(--muted);font-size:14px;margin:0}
+.soft{background:var(--bg)}.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.price{border:1px solid var(--line);background:#fff;border-radius:14px;padding:26px}.price.featured{border:2px solid var(--gold);box-shadow:0 10px 30px #122b4310}.price h3{color:var(--navy);margin:0}.price .amount{font-size:34px;font-weight:800;color:var(--navy);margin:10px 0}.price .amount span{font-size:13px;color:var(--muted);font-weight:500}.price ul{padding-left:19px;color:var(--muted);font-size:14px;min-height:112px}.price .btn{width:100%;text-align:center}
+.note{font-size:12px;color:var(--muted);margin-top:20px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.step{padding:20px;border-left:3px solid var(--gold);background:#fff;border-radius:0 10px 10px 0}.step b{display:block;color:var(--navy);margin-bottom:6px}.step p{font-size:13px;color:var(--muted);margin:0}
+.order-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:27px}.panel h3{color:var(--navy);margin-top:0}.field{margin:0 0 14px}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;border:1px solid #d7e0e8;border-radius:7px;padding:12px;font:inherit;font-size:14px;background:#fff}.field textarea{min-height:105px;resize:vertical}.formbtn{width:100%;font:inherit;font-weight:700}
+.paymentbox{background:var(--navy);color:#fff;border-radius:14px;padding:28px}.paymentbox p{color:#d7e1ea;font-size:14px}.paymentbox li{margin:8px 0;color:#e3ebf2;font-size:14px}
+footer{background:#0c1c2d;color:#d4dee7;padding:48px 0 24px}.footgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}.footgrid h4{color:#fff;margin-top:0}.footgrid p,.footgrid a{font-size:13px;color:#bdcbd8}.copyright{border-top:1px solid #ffffff22;margin-top:30px;padding-top:18px;font-size:12px;color:#9fb0bf}
+.disclaimer{font-size:12px;color:#8c6a2c;background:#fff8e9;border:1px solid #f0dfbd;padding:13px;border-radius:8px;margin-top:18px}
+@media(max-width:800px){nav{display:none}.hero-grid,.order-grid{grid-template-columns:1fr}.cards,.price-grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.hero{padding:68px 0}.footgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.cards,.price-grid,.steps,.trust-row,.footgrid{grid-template-columns:1fr}.nav{height:68px}.navbtn{padding:10px 12px;font-size:12px}section{padding:58px 0}.section-head h2{font-size:29px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home">MOEEZ BOOKKEEPING<small>REMOTE BUSINESS SUPPORT</small></a>
+  <nav><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#how">How it works</a><a href="#contact">Contact</a><a href="#portal">Client portal</a></nav>
+  <a class="navbtn" href="#contact">Request a quote</a>
+</div></header>
+
+<main id="home">
+<section class="hero"><div class="wrap hero-grid">
+  <div><div class="eyebrow">Remote bookkeeping administration</div>
+    <h1>Clear records.<br>More organised businesses.</h1>
+    <p>Practical bookkeeping administration and records support for UK small businesses and accountancy practices — delivered remotely from Pakistan.</p>
+    <div class="hero-actions"><a class="btn" href="#contact">Discuss your requirements</a><a class="btn secondary" href="#services">Explore services</a></div>
+  </div>
+  <div class="hero-card"><div class="eyebrow">Our approach</div><h3>Reliable support, organised work</h3><div class="metric">UK + PK</div><p>Serving UK-based customers remotely from Pakistan, with clear scopes, agreed deadlines and careful handling of information.</p><hr style="border:0;border-top:1px solid #ffffff30"><p><strong>Starting with:</strong><br>Transaction data entry · Invoice registers · Records organisation</p></div>
+</div></section>
+
+<div class="trust"><div class="wrap trust-row">
+  <div><strong>Clear service scope</strong>Agreed tasks and timelines</div>
+  <div><strong>Remote delivery</strong>Based in Pakistan</div>
+  <div><strong>Confidentiality first</strong>Careful data handling</div>
+</div></div>
+
+<section id="services"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">What we can help with</div><h2>Practical bookkeeping support</h2><p>Administrative support for organised financial records. Work is completed to the client's instructions and, where appropriate, reviewed by their qualified accountant.</p></div>
+  <div class="cards">
+    <article class="card"><div class="ico">▤</div><h3>Transaction data entry</h3><p>Enter sales, purchases and expenses into agreed spreadsheets or bookkeeping systems, following supplied coding instructions.</p></article>
+    <article class="card"><div class="ico">⇄</div><h3>Bank record organisation</h3><p>Organise transaction lists, match records for review and flag missing information or items that need clarification.</p></article>
+    <article class="card"><div class="ico">▧</div><h3>Invoice registers</h3><p>Maintain invoice lists, record dates and reference numbers, and help track due dates and supporting documents.</p></article>
+    <article class="card"><div class="ico">▦</div><h3>Spreadsheet support</h3><p>Build and maintain clear Excel or Google Sheets registers, summaries and simple tracking templates.</p></article>
+    <article class="card"><div class="ico">▣</div><h3>Document organisation</h3><p>Organise receipts and business records into agreed folders and naming structures for easier review.</p></article>
+    <article class="card"><div class="ico">✓</div><h3>Monthly admin support</h3><p>Prepare draft schedules and checklists for review by the customer or their appointed accountant.</p></article>
+  </div>
+</div></section>
+
+<section class="soft" id="pricing"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Simple starting packages</div><h2>Choose the support you need</h2><p>Illustrative introductory prices. Final fees depend on transaction volume, complexity, turnaround and the agreed scope.</p></div>
+  <div class="price-grid">
+    <article class="price"><h3>Starter</h3><div class="amount">£25 <span>/ from</span></div><ul><li>Small admin task or defined batch</li><li>Basic spreadsheet updates</li><li>Agreed delivery date</li></ul><a class="btn" href="#contact" onclick="pick('Starter — from £25')">Enquire about Starter</a></article>
+    <article class="price featured"><h3>Basic Monthly</h3><div class="amount">£50 <span>/ from per month</span></div><ul><li>Recurring records organisation</li><li>Invoice or expense register updates</li><li>Monthly task summary</li></ul><a class="btn" href="#contact" onclick="pick('Basic Monthly — from £50/month')">Enquire about Basic</a></article>
+    <article class="price"><h3>Regular Support</h3><div class="amount">£100 <span>/ from per month</span></div><ul><li>Agreed recurring admin support</li><li>Transaction and document organisation</li><li>Defined monthly workload</li></ul><a class="btn" href="#contact" onclick="pick('Regular Support — from £100/month')">Enquire about Regular</a></article>
+  </div>
+  <p class="note">No payment is taken on this website. A written quote and invoice will be provided after the scope is agreed. Prices are not a promise of tax, audit or regulated accountancy services.</p>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">A straightforward process</div><h2>How it works</h2><p>Every assignment begins with a conversation and a clearly agreed scope.</p></div>
+  <div class="steps">
+    <div class="step"><b>1. Send an enquiry</b><p>Tell us what records or administrative support you need.</p></div>
+    <div class="step"><b>2. Agree the scope</b><p>We confirm deliverables, timeline, fee and any review arrangements.</p></div>
+    <div class="step"><b>3. Receive an invoice</b><p>Approved clients receive an invoice with verified payment instructions.</p></div>
+    <div class="step"><b>4. Work begins</b><p>After payment is confirmed and secure access is arranged, the agreed work starts.</p></div>
+  </div>
+</div></section>
+
+<section class="soft" id="contact"><div class="wrap order-grid">
+  <div><div class="eyebrow">Start a conversation</div><h2 style="font-size:34px;color:var(--navy);line-height:1.2">Tell us what support you need.</h2><p style="color:var(--muted)">Use the enquiry form to prepare an email request. Please do not include bank statements, passwords, account numbers or other sensitive financial documents in your first enquiry.</p>
+    <div class="disclaimer"><strong>Important:</strong> This is a draft business website. Review the legal, privacy and payment arrangements before publishing or accepting customer information.</div>
+  </div>
+  <div class="panel"><h3>Request a quote</h3>
+    <form id="enquiry">
+      <div class="field"><label for="name">Your name</label><input id="name" required placeholder="Full name"></div>
+      <div class="field"><label for="email">Business email</label><input id="email" type="email" required placeholder="you@business.co.uk"></div>
+      <div class="field"><label for="service">Service of interest</label><select id="service"><option>Transaction data entry</option><option>Bank record organisation</option><option>Invoice registers</option><option>Spreadsheet support</option><option>Monthly admin support</option><option>Not sure — please advise</option></select></div>
+      <div class="field"><label for="package">Indicative package</label><select id="package"><option>Not sure yet</option><option>Starter — from £25</option><option>Basic Monthly — from £50/month</option><option>Regular Support — from £100/month</option></select></div>
+      <div class="field"><label for="message">Briefly describe your requirements</label><textarea id="message" required placeholder="Describe the type and approximate volume of work. Do not include confidential financial data."></textarea></div>
+      <button class="btn formbtn" type="submit">Prepare enquiry email</button>
+      <p class="note">This opens your email application. It does not submit or store information on this website.</p>
+    </form>
+  </div>
+</div></section>
+
+<section><div class="wrap order-grid">
+  <div><div class="eyebrow">Payment process</div><h2 style="font-size:32px;color:var(--navy);line-height:1.2">Pay by international bank transfer.</h2><p style="color:var(--muted)">For the initial version, payments are handled manually by invoice. This avoids collecting payment details on the website and lets you confirm the correct receiving account with your bank.</p></div>
+  <div class="paymentbox"><h3 style="margin-top:0">How payment works</h3><ol><li>We agree the service and issue an invoice.</li><li>The invoice provides the verified bank transfer instructions and currency.</li><li>You make the transfer through your bank.</li><li>Work starts after the payment is confirmed by the receiving bank.</li></ol><p><strong>Security:</strong> Bank details are shared only on a genuine invoice after the receiving account and export-payment process have been confirmed with the bank. Never send card PINs, passwords or one-time codes.</p></div>
+</div></section>
+</main>
+
+
+<section id="portal" class="soft"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Client area preview</div><h2>Customer portal & service tracking</h2><p>Preview the customer experience. This version uses sample data in your browser only; it is not a live account system.</p></div>
+  <div class="order-grid">
+    <div class="panel">
+      <h3>Client sign-in preview</h3>
+      <p style="color:var(--muted);font-size:14px">A real sign-in system must be connected to a secure authentication provider before customers use it.</p>
+      <div class="field"><label for="demoEmail">Email address</label><input id="demoEmail" type="email" placeholder="client@example.co.uk"></div>
+      <div class="field"><label for="demoPassword">Password</label><input id="demoPassword" type="password" placeholder="Demo only — do not enter a real password"></div>
+      <button class="btn formbtn" type="button" onclick="showPortal()">Open sample dashboard</button>
+      <p class="note">Demo button only. No password is created, checked or saved.</p>
+    </div>
+    <div class="panel" id="clientDashboard" aria-live="polite">
+      <h3>Sample customer dashboard</h3>
+      <p style="color:var(--muted);font-size:14px">Sign in preview to view example service activity.</p>
+      <div id="dashboardContent" hidden>
+        <div style="display:flex;justify-content:space-between;gap:10px;align-items:center"><strong>Welcome, Sample Client</strong><span style="font-size:12px;background:#fff3d9;color:#805b18;padding:5px 9px;border-radius:20px">Demo account</span></div>
+        <hr style="border:0;border-top:1px solid var(--line);margin:18px 0">
+        <p><strong>Request #MBS-001</strong><br><span style="color:var(--muted);font-size:13px">Monthly transaction organisation · Awaiting scope approval</span></p>
+        <p><strong>Invoice #MBS-INV-001</strong><br><span style="color:var(--muted);font-size:13px">£50.00 · Example invoice · Not payable</span></p>
+        <p><strong>Payment status:</strong> <span style="color:#805b18">Awaiting manual verification</span></p>
+        <button class="btn" type="button" onclick="hidePortal()">Close sample dashboard</button>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap order-grid">
+  <div><div class="eyebrow">Invoice & payment workflow</div><h2 style="font-size:32px;color:var(--navy);line-height:1.2">Clear invoices and payment references.</h2><p style="color:var(--muted)">A real invoice should be issued only after the service scope, customer details, legal business identity and receiving bank instructions are confirmed.</p></div>
+  <div class="panel"><h3>Sample invoice preview</h3>
+    <div style="background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:18px">
+      <div style="display:flex;justify-content:space-between;gap:12px"><strong>MOEEZ BOOKKEEPING SERVICES</strong><span style="font-size:12px;color:var(--muted)">DRAFT</span></div>
+      <p style="font-size:13px;color:var(--muted)">Invoice: MBS-INV-DEMO<br>Currency: GBP (£)<br>Bill to: Sample customer</p>
+      <hr style="border:0;border-top:1px solid var(--line)">
+      <div style="display:flex;justify-content:space-between"><span>Bookkeeping admin support</span><strong>£50.00</strong></div>
+      <hr style="border:0;border-top:1px solid var(--line)">
+      <div style="display:flex;justify-content:space-between;font-size:18px"><strong>Total</strong><strong>£50.00</strong></div>
+      <p style="font-size:12px;color:#805b18;margin-bottom:0">Example only — not a valid invoice or payment request.</p>
+    </div>
+    <div class="field" style="margin-top:16px"><label for="payRef">Payment reference submission preview</label><input id="payRef" placeholder="Enter bank transfer reference (demo)"></div>
+    <button class="btn formbtn" type="button" onclick="paymentDemo()">Submit sample payment reference</button>
+    <p id="paymentMsg" class="note" aria-live="polite">This preview does not send payment information or verify funds.</p>
+  </div>
+</div></section>
+
+<section class="soft"><div class="wrap order-grid">
+  <div><div class="eyebrow">Secure document workflow</div><h2 style="font-size:32px;color:var(--navy);line-height:1.2">Share files only through an approved secure portal.</h2><p style="color:var(--muted)">The upload control below demonstrates the intended customer experience. It does not transmit or store files. Do not select real bank statements, identity documents or customer records on this demo.</p></div>
+  <div class="panel"><h3>Document upload preview</h3>
+    <div class="field"><label for="fileDemo">Choose a sample file</label><input id="fileDemo" type="file" accept=".pdf,.csv,.xlsx,.xls,.docx,.jpg,.png" onchange="filePreview()"></div>
+    <p id="fileMsg" class="note" aria-live="polite">Allowed example formats: PDF, CSV, XLSX, DOCX, JPG and PNG.</p>
+    <button class="btn formbtn" type="button" onclick="uploadDemo()">Preview upload</button>
+    <div class="disclaimer">Production requirements: authenticated customer access, encrypted transfer and storage, file-size/type validation, malware scanning, access controls, retention/deletion rules and a documented privacy notice.</div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Owner operations</div><h2>Administrator workflow</h2><p>For the owner: track enquiries, issue invoices, and reconcile payments against the bank account. This checklist is guidance, not a live admin console.</p></div>
+  <div class="cards">
+    <article class="card"><div class="ico">1</div><h3>Review request</h3><p>Confirm customer identity, service scope, volume, deadline and whether the work is within your competence.</p></article>
+    <article class="card"><div class="ico">2</div><h3>Issue invoice</h3><p>Use a unique invoice number, agreed GBP amount, due date, accurate legal details and verified bank instructions.</p></article>
+    <article class="card"><div class="ico">3</div><h3>Verify payment</h3><p>Check the incoming credit with your bank. A customer-submitted reference or screenshot is not proof of cleared funds.</p></article>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="footgrid">
+    <div><div class="brand">MOEEZ BOOKKEEPING<small>REMOTE BUSINESS SUPPORT</small></div><p>Remote bookkeeping administration and records support for UK small businesses and accountancy practices.</p></div>
+    <div><h4>Explore</h4><p><a href="#services">Services</a></p><p><a href="#pricing">Pricing</a></p><p><a href="#how">How it works</a></p></div>
+    <div><h4>Contact</h4><p>Islamabad, Pakistan</p><p>Business email: <strong>Deadlyzerok@gmail.com</strong></p><p>Service availability and response times confirmed by email.</p></div>
+  </div>
+  <div class="copyright">© <span id="year"></span> Moeez Bookkeeping Services. Draft website — not a registered-company claim.</div>
+  <p class="copyright">We provide administrative bookkeeping support only. We do not advertise audit, tax advice, statutory accounts certification or other regulated professional services. Services are subject to a written agreement, applicable law and appropriate professional review.</p>
+</div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+function showPortal(){document.getElementById('dashboardContent').hidden=false;}
+function hidePortal(){document.getElementById('dashboardContent').hidden=true;}
+function paymentDemo(){const v=document.getElementById('payRef').value.trim();document.getElementById('paymentMsg').textContent=v?'Demo reference recorded on this page only. No bank account has been checked and no payment has been verified.':'Please enter a sample reference first.';}
+function filePreview(){const f=document.getElementById('fileDemo').files[0];document.getElementById('fileMsg').textContent=f?('Selected for preview only: '+f.name+' ('+Math.ceil(f.size/1024)+' KB). The file has NOT been uploaded.'):'No file selected.';}
+function uploadDemo(){const f=document.getElementById('fileDemo').files[0];document.getElementById('fileMsg').textContent=f?('Preview only: '+f.name+'. No file was transmitted or stored. Do not use real customer financial documents here.'):'Choose a sample file first.';}
+
+function pick(value){document.getElementById('package').value=value;}
+document.getElementById('enquiry').addEventListener('submit',function(e){
+  e.preventDefault();
+  const name=document.getElementById('name').value.trim();
+  const email=document.getElementById('email').value.trim();
+  const service=document.getElementById('service').value;
+  const pack=document.getElementById('package').value;
+  const message=document.getElementById('message').value.trim();
+  const subject=encodeURIComponent('Bookkeeping services enquiry — '+service);
+  const body=encodeURIComponent('Name: '+name+'\nEmail: '+email+'\nService: '+service+'\nPackage: '+pack+'\n\nRequirements:\n'+message+'\n\nPlease contact me to discuss the scope and quote.');
+  window.location.href='mailto:Deadlyzerok@gmail.com?subject='+subject+'&body='+body;
+});
+</script>
+</body>
+</html>
